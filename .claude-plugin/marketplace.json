@@ -1,0 +1,19 @@
+{
+  "name": "dataxapi",
+  "owner": {
+    "name": "DataXAPI",
+    "email": "support@dataxapi.com",
+    "url": "https://dataxapi.com"
+  },
+  "metadata": {
+    "description": "DataXAPI plugin for Claude: public social media data from RedNote (Xiaohongshu), Douyin, WeChat, TikTok, YouTube and more."
+  },
+  "plugins": [
+    {
+      "name": "dataxapi",
+      "source": "./plugins/dataxapi",
+      "description": "Public social media data for Claude: posts, comments, creators, trends and transcripts from RedNote (Xiaohongshu), Douyin, WeChat, TikTok, YouTube, X and more. Pay per call; failed calls are not charged.",
+      "category": "data"
+    }
+  ]
+}
