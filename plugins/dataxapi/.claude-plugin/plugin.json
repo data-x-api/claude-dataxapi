@@ -11,11 +11,21 @@
   "homepage": "https://dataxapi.com/mcp/?ref=claude-dir",
   "repository": "https://github.com/data-x-api/claude-dataxapi",
   "license": "MIT",
-  "keywords": ["social-media-data", "rednote", "xiaohongshu", "douyin", "wechat", "tiktok", "youtube", "comments", "transcripts", "market-research"],
-  "icon": "./assets/logo.png",
+  "keywords": [
+    "social-media-data",
+    "rednote",
+    "xiaohongshu",
+    "douyin",
+    "wechat",
+    "tiktok",
+    "youtube",
+    "comments",
+    "transcripts",
+    "market-research"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://dataxapi.com/docs/?ref=claude-dir",
   "supportUrl": "https://github.com/data-x-api/claude-dataxapi/issues",
   "privacyPolicyUrl": "https://dataxapi.com/privacy/",
-  "termsOfServiceUrl": "https://dataxapi.com/terms/",
-  "network": { "hosts": ["api.dataxapi.com"] }
+  "termsOfServiceUrl": "https://dataxapi.com/terms/"
 }

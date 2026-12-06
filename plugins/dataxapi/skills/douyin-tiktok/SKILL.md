@@ -27,7 +27,7 @@ Check each with `describe` before calling; use `find` for anything else.
 ## Typical flows
 
 - **Same product, two markets.** Search Douyin in Chinese and TikTok in the local language, take the top videos from each, compare views, likes and comment themes side by side.
-- **A video's comments.** Pass the share link as `url` to the matching `videos.comments.list`; page with `cursor` until the user's sample size is reached.
+- **A video's comments.** Give the share link as `url` to the matching `videos.comments.list`; page with `cursor` until the user's sample size is reached.
 - **Creator shortlist.** `users.search` or `xingtu.creators.search` -> `users.videos.list` -> engagement per video.
 
 State the number of calls and the most it can cost before starting.

@@ -7,7 +7,7 @@ description: Use when the user wants to export or analyse the comments under a p
 
 ## Steps
 
-1. **Identify the platform and the post** from the link the user gives. Pass the link as `url` (or the post ID as `id`).
+1. **Identify the platform and the post** from the link the user gives. Give the link as `url` (or the post ID as `id`).
 2. **Find the comments endpoint**: `find` with "<platform> comments", e.g. `tiktok.videos.comments.list`, `douyin.videos.comments.list`, `xiaohongshu.notes.comments.list`, `youtube.videos.comments.list`. Replies under a comment have their own endpoint (`<platform>.comments.replies.list`).
 3. **Agree the size and price.** `describe` gives the price per page and items per page. Tell the user how many pages the sample needs and the most it costs. For a large export, use `call` with `collect_items` and `max_spend` so it pages by itself and stops at the budget.
 4. **Write the file.** Columns: comment_id, text, author_name, likes, replies, published_at, plus parent_id for replies. Save as UTF-8 CSV with a header row (in Claude Code, write the file to the project; elsewhere, offer it as a file or a table).
