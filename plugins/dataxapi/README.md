@@ -1,6 +1,6 @@
 # DataXAPI for Claude
 
-Public social media data inside Claude: posts, comments, creator profiles, trending lists and video transcripts from **RedNote (Xiaohongshu)**, **Douyin**, **WeChat Official Accounts and WeChat Channels**, Weibo, Bilibili, Zhihu, Kuaishou, **TikTok**, **YouTube**, X, Instagram, Reddit and more, 21 platforms in all. DataXAPI is a public social media data API built for AI agents: one sign-in, one set of parameters across platforms, pay per call.
+Use Claude to read comments on a RedNote or Douyin post, compare prices on online stores, or check the sources behind an AI answer. Sign in once and pay per call. Check the [live catalog and unit prices](https://dataxapi.com/apis/?ref=gh-claude-dataxapi) before running a request.
 
 ## Install
 
